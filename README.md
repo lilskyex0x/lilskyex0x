@@ -48,7 +48,6 @@ A self-taught programmer, looking for opportunities to become a full-stack devel
 *   📖  I'm studying at Stamford International University
 *   🖥️  See my portfolio at [Website](http://lilskyex0x.github.io/Project--My-personal-portfolio/)
 *   ✉️  You can contact me at [lilskyex0x.apk@gmail.com](mailto:lilskyex0x.apk@gmail.com)
-*   🏆  I'm one of [the top GitHub contributors in Myanmar](https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/myanmar.md)
 *   🤝  I'm open to collaborating on any projects
 
 ---
